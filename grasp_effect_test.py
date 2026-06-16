@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import importlib.util
 import json
+import pandas
 import os
 import sys
 from typing import Any, Dict, Tuple
